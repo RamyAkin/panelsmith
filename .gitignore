@@ -1,0 +1,9 @@
+.swarm/
+node_modules/
+.next/
+.env*
+!.env.example
+/projects/
+*.tsbuildinfo
+next-env.d.ts
+out/

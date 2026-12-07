@@ -1,0 +1,2 @@
+{ "candidates": [{ "finishReason": "STOP", "content": { "role": "model", "parts": [{ "text": "Here you go" }, { "inlineData": { "mimeType": "image/png", "data": "UE5HREFUQQ==" } }] } }],
+  "usageMetadata": { "promptTokenCount": 800, "candidatesTokenCount": 1290 } }

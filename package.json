@@ -1,0 +1,42 @@
+{
+  "name": "panelsmith",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Open-source AI comic and manga maker. Bring your own API keys or use local models.",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "panelsmith": "bin/panelsmith.mjs"
+  },
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "make": "tsx src/cli.ts",
+    "demo": "tsx src/cli.ts \"a cat learns to fly\" --fake --out out/demo-page.png"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "fflate": "0.8.3",
+    "next": "16.5.0",
+    "opentype.js": "2.0.0",
+    "pdf-lib": "1.17.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/opentype.js": "1.3.10",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

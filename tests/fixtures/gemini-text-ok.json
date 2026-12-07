@@ -1,0 +1,2 @@
+{ "candidates": [{ "finishReason": "STOP", "content": { "role": "model", "parts": [{ "text": "gem text" }] } }],
+  "usageMetadata": { "promptTokenCount": 30, "candidatesTokenCount": 5, "thoughtsTokenCount": 10 } }

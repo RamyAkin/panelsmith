@@ -1,0 +1,12 @@
+{ "title": "Kit Learns To Fly",
+  "characters": [
+    { "name": "Kit", "role": "hero cat", "hair": "orange fur", "build": "small", "outfit": "red scarf", "colours": "orange, red" },
+    { "name": "Owl", "role": "mentor", "hair": "grey feathers", "build": "round", "outfit": "tiny glasses", "colours": "grey, gold" }
+  ],
+  "panels": [
+    { "shot": "establishing", "description": "A rooftop at dawn.", "characters": ["Kit"], "bubbles": [{ "kind": "caption", "speaker": null, "text": "Dawn." }] },
+    { "shot": "medium", "description": "Kit meets Owl.", "characters": ["Kit", "Owl"], "bubbles": [{ "kind": "speech", "speaker": "Owl", "text": "Cats do not fly." }, { "kind": "speech", "speaker": "Kit", "text": "Watch me." }] },
+    { "shot": "close-up", "description": "Kit's determined face.", "characters": ["Kit"], "bubbles": [] },
+    { "shot": "wide", "description": "Kit leaps off the roof.", "characters": ["Kit"], "bubbles": [{ "kind": "shout", "speaker": "Kit", "text": "Here I go!" }] },
+    { "shot": "wide", "description": "Kit glides over the city.", "characters": ["Kit", "Owl"], "bubbles": [{ "kind": "thought", "speaker": "Owl", "text": "Impossible." }] }
+  ] }

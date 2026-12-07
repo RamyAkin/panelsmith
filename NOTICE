@@ -1,0 +1,10 @@
+Panelsmith
+Copyright 2026 The Panelsmith authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It bundles the following fonts under the SIL Open Font License 1.1:
+- Comic Neue, Copyright 2014 The Comic Neue Project Authors (assets/fonts/OFL-ComicNeue.txt)
+- Bangers, Copyright 2010 The Bangers Project Authors (assets/fonts/OFL-Bangers.txt)
+
+Third-party software and models are listed in THIRD_PARTY_NOTICES.md.
